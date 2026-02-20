@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="this page is for calculating ages">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="css/style-css.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <title>Frontend Mentor | Age calculator app</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <div class="calculator-age">
+    <ul class="list-unstyled d-flex gap-3 m-0 mb-5 position-relative">
+      <li>
+        <div class="title-day">DAY</div>
+        <input class="num-day mb-2" type="number" placeholder="DD">
+        <span class="required hide">This field is required</span>
+      </li>
+      <li>
+        <div class="title-day">MONTH</div>
+        <input class="num-month mb-2" type="number" placeholder="MM">
+        <span class="required hide">This field is required</span>
+      </li>
+      <li>
+        <div class="title-day">YEAR</div>
+        <input class="num-year mb-2" type="number" placeholder="YYYY">
+        <span class="required hide">This field is required</span>
+      </li>
+      <div class="img position-absolute">
+        <img class="img-fluid" src="assets/images/icon-arrow.svg" alt="">
+      </div>
+    </ul>
+    <div class="putting-age ">
+      <div class="put-years d-flex align-items-center gap-2">
+        <span class="year-span spanner">--</span>
+        <div>years</div>
+      </div>
+      <div class="put-years d-flex align-items-center gap-2">
+        <span class="month-span spanner">--</span>
+        <div>months</div>
+      </div>
+      <div class="put-years d-flex align-items-center gap-2">
+        <span class="day-span spanner">--</span>
+        <div>days</div>
+      </div>
+    </div>
+
+  </div>
+
+
+  <script src="main.js"></script>
+</body>
+
+</html>

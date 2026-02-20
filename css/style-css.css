@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --purple-500: hsl(259, 100%, 65%);
+    --red-400: hsl(0, 100%, 67%);
+    --white: hsl(0, 100%, 100%);
+    --grey-100: hsl(0, 0%, 94%);
+    --grey-200: hsl(0, 0%, 86%);
+    --grey-500: hsl(0, 1%, 44%);
+    --black: hsl(0, 0%, 0%);
+    --font-size: 32px;
+}
+
+body {
+    font-family: "Poppins", sans-serif !important;
+    background-color: var(--grey-100) !important;
+    height: 80vh;
+    display: grid;
+    place-items: center;
+}
+
+.calculator-age {
+    width: 700px;
+    background-color: var(--white);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 50%;
+    padding: 2.7rem 3.5rem;
+}
+
+.calculator-age ul {
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--grey-100);
+}
+
+.calculator-age ul .img {
+    bottom: -2rem;
+    right: -9px;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background-color: var(--purple-500);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.calculator-age ul .img:hover {
+    background-color: var(--black);
+}
+
+
+.calculator-age ul li {
+    display: flex;
+    flex-direction: column;
+}
+
+.calculator-age ul li .title-day {
+    color: var(--grey-500);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+}
+
+.calculator-age ul li input {
+    border: none;
+    outline: none;
+    padding: 15px;
+    width: 150px;
+    border-radius: 8px;
+    border: 1px solid var(--grey-100);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+
+/* ======= span - required ===== */
+
+.required {
+    font-size: 13px;
+    font-style: italic;
+    color: var(--red-400);
+}
+
+.hide {
+    display: none;
+}
+
+.put-years {
+    font-style: italic;
+    font-size: 82px;
+    font-weight: 900;
+}
+
+.put-years span {
+    color: var(--purple-500);
+}
+
+/* # Front-end Style Guide
+
+## Layout
+
+The designs were created to the following widths:
+
+- Mobile: 375px
+- Desktop: 1440px
+
+> 💡 These are just the design sizes. Ensure content is responsive and meets WCAG requirements by testing the full range of screen sizes from 320px to large screens.
+
+## Colors
+
+### Primary
+
+- Purple 500: hsl(259, 100%, 65%)
+- Red 400: hsl(0, 100%, 67%)
+
+### Neutral
+
+- White: hsl(0, 100%, 100%)
+- Grey 100: hsl(0, 0%, 94%)
+- Grey 200: hsl(0, 0%, 86%)
+- Grey 500: hsl(0, 1%, 44%)
+- Black: hsl(0, 0%, 0%)
+
+## Typography
+
+### Body Copy
+
+- Font size (inputs): 32px
+
+### Font
+
+- Family: [Poppins](https://fonts.google.com/specimen/Poppins)
+- Weights: 400i, 700, 800i
+
+> 💎 [Upgrade to Pro](https://www.frontendmentor.io/pro?ref=style-guide) for design file access to see all design details and get hands-on experience using a professional workflow with tools like Figma. */
